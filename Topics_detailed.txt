@@ -1,0 +1,50 @@
+🟢 DAYS 1–10: HOOK PEOPLE (Very easy, very relatable)
+
+These make people save & share.
+
+Day 1 – What is AI (and what it is NOT)
+Day 2 – AI vs ML vs DL (one picture explanation)
+Day 3 – Why ChatGPT feels “smart”
+Day 4 – Tokens explained like LEGO blocks
+Day 5 – Why AI sometimes gives wrong answers (hallucinations)
+Day 6 – Context Window: Why AI “forgets” old messages
+Day 7 – Prompting: Why HOW you ask matters
+Day 8 – Temperature in AI (creativity vs accuracy)
+Day 9 – Training vs Inference (learning vs answering)
+Day 10 – Can AI really “think”? (Truth explained)
+
+🔥 These 10 alone can bring followers.
+
+🟡 DAYS 11–20: CORE AI CONCEPTS (This builds trust)
+
+Now people start seeing you as knowledgeable.
+
+Day 11 – Tokens → Embeddings (simple meaning map)
+Day 12 – What are Embeddings REALLY used for?
+Day 13 – Vector Databases (AI’s memory cupboard)
+Day 14 – Transformers (brain of modern AI)
+Day 15 – Attention mechanism (AI’s spotlight)
+Day 16 – Why Transformers beat RNNs (no math)
+Day 17 – Fine-tuning vs Prompting vs RAG
+Day 18 – What is RAG (Retrieval Augmented Generation)
+Day 19 – Why companies prefer RAG over fine-tuning
+Day 20 – Real-life RAG example (company chatbot)
+
+💡 At this stage, people start trusting you.
+
+🔵 DAYS 21–30: MODERN + ADVANCED (Authority zone)
+
+This separates you from “AI reels people”.
+
+Day 21 – What is an AI Agent?
+Day 22 – Chatbots vs Agents (huge clarity post)
+Day 23 – Tool Calling (AI using calculators, APIs)
+Day 24 – Memory in AI (short-term vs long-term)
+Day 25 – Why agents fail in real life
+Day 26 – Multi-agent systems (AI teamwork)
+Day 27 – GraphRAG (RAG + Knowledge Graphs)
+Day 28 – Why AI apps feel slow sometimes (latency)
+Day 29 – Cost of running AI (tokens = money)
+Day 30 – How real AI products are built (big picture)
+
+🎯 Day 30 should feel like a milestone post.

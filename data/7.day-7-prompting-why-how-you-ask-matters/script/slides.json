@@ -1,0 +1,195 @@
+{
+  "topic": "Day 7: Prompting \u2013 Why HOW you ask matters",
+  "slides": [
+    {
+      "title": "Your AI\u2019s Output Sucks?",
+      "subtitle": "Maybe it\u2019s how you\u2019re asking.",
+      "content": [
+        {
+          "key": "Problem",
+          "value": "Garbage in, garbage out \u2013 even with AI."
+        },
+        {
+          "key": "Solution",
+          "value": "Prompting is a skill. Master it."
+        },
+        {
+          "key": "Why Care?",
+          "value": "Better prompts = better results."
+        }
+      ],
+      "next": "What is Prompting?"
+    },
+    {
+      "title": "What is Prompting?",
+      "subtitle": "It\u2019s not just asking questions.",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "Crafting input to guide AI output."
+        },
+        {
+          "key": "Example",
+          "value": "Vague: \u2018Tell me about dogs.\u2019 Specific: \u2018List 5 breeds good for apartments.\u2019"
+        },
+        {
+          "key": "Key Idea",
+          "value": "Precision matters."
+        }
+      ],
+      "next": "Why Structure Matters"
+    },
+    {
+      "title": "Why Structure Matters",
+      "subtitle": "AI isn\u2019t human \u2013 it\u2019s pattern-based.",
+      "content": [
+        {
+          "key": "Fact",
+          "value": "Structured prompts = predictable outputs."
+        },
+        {
+          "key": "Example",
+          "value": "\u2018Step 1: Research. Step 2: Summarize.\u2019 vs. \u2018Just do it.\u2019"
+        },
+        {
+          "key": "Takeaway",
+          "value": "Break tasks into clear steps."
+        }
+      ],
+      "next": "The Role of Context"
+    },
+    {
+      "title": "The Role of Context",
+      "subtitle": "AI doesn\u2019t \u2018know\u2019 \u2013 it predicts.",
+      "content": [
+        {
+          "key": "Problem",
+          "value": "Missing context = irrelevant answers."
+        },
+        {
+          "key": "Solution",
+          "value": "Provide background or examples."
+        },
+        {
+          "key": "Example",
+          "value": "\u2018Explain like I\u2019m 5\u2019 vs. \u2018Explain to a data scientist.\u2019"
+        }
+      ],
+      "next": "Tone and Style"
+    },
+    {
+      "title": "Tone and Style",
+      "subtitle": "AI mirrors your input.",
+      "content": [
+        {
+          "key": "Rule",
+          "value": "Formal prompt = formal response."
+        },
+        {
+          "key": "Example",
+          "value": "Casual: \u2018What\u2019s up with blockchain?\u2019 Professional: \u2018Summarize blockchain\u2019s impact on finance.\u2019"
+        },
+        {
+          "key": "Tip",
+          "value": "Match tone to your goal."
+        }
+      ],
+      "next": "Iterative Refinement"
+    },
+    {
+      "title": "Iterative Refinement",
+      "subtitle": "First try rarely works.",
+      "content": [
+        {
+          "key": "Process",
+          "value": "Test, tweak, repeat."
+        },
+        {
+          "key": "Example",
+          "value": "From \u2018Write a poem\u2019 to \u2018Write a 4-line haiku about autumn.\u2019"
+        },
+        {
+          "key": "Pro Tip",
+          "value": "Use AI\u2019s output to refine your prompt."
+        }
+      ],
+      "next": "Common Pitfalls"
+    },
+    {
+      "title": "Common Pitfalls",
+      "subtitle": "What NOT to do.",
+      "content": [
+        {
+          "key": "Mistake 1",
+          "value": "Overloading with details."
+        },
+        {
+          "key": "Mistake 2",
+          "value": "Being too vague or abstract."
+        },
+        {
+          "key": "Mistake 3",
+          "value": "Ignoring AI\u2019s limitations."
+        }
+      ],
+      "next": "Tools and Techniques"
+    },
+    {
+      "title": "Tools and Techniques",
+      "subtitle": "Level up your prompting game.",
+      "content": [
+        {
+          "key": "Technique 1",
+          "value": "Use role-playing: \u2018Act as a [role].\u2019"
+        },
+        {
+          "key": "Technique 2",
+          "value": "Chain prompts for complex tasks."
+        },
+        {
+          "key": "Tool",
+          "value": "Prompt libraries and templates."
+        }
+      ],
+      "next": "Real-World Applications"
+    },
+    {
+      "title": "Real-World Applications",
+      "subtitle": "Where prompting shines.",
+      "content": [
+        {
+          "key": "Use Case 1",
+          "value": "Generating code with specific requirements."
+        },
+        {
+          "key": "Use Case 2",
+          "value": "Creating personalized marketing copy."
+        },
+        {
+          "key": "Use Case 3",
+          "value": "Automating customer support responses."
+        }
+      ],
+      "next": "Final Thoughts"
+    },
+    {
+      "title": "Final Thoughts",
+      "subtitle": "Prompting is a superpower.",
+      "content": [
+        {
+          "key": "Key Takeaway",
+          "value": "How you ask determines what you get."
+        },
+        {
+          "key": "Action Step",
+          "value": "Experiment and document what works."
+        },
+        {
+          "key": "Next Step",
+          "value": "Practice, practice, practice."
+        }
+      ],
+      "next": "End of Carousel"
+    }
+  ]
+}

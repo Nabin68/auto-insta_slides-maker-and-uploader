@@ -1,0 +1,176 @@
+{
+  "topic": "Day 6: Context Window \u2013 Why AI \u201cforgets\u201d old messages",
+  "slides": [
+    {
+      "title": "Ever wondered why AI forgets?",
+      "subtitle": "The mystery of the context window",
+      "content": [
+        {
+          "key": "Question",
+          "value": "Why does AI seem to forget older messages?"
+        },
+        {
+          "key": "Relevance",
+          "value": "Impacts how AI handles long conversations"
+        },
+        {
+          "key": "Curiosity",
+          "value": "Discover the limits of AI memory"
+        }
+      ],
+      "next": "What is a context window?"
+    },
+    {
+      "title": "What is a context window?",
+      "subtitle": "The AI\u2019s short-term memory",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "Fixed number of tokens AI can process at once"
+        },
+        {
+          "key": "Example",
+          "value": "Like reading a book but only remembering the last few pages"
+        },
+        {
+          "key": "Why it matters",
+          "value": "Determines how much history AI can use"
+        }
+      ],
+      "next": "How does it work?"
+    },
+    {
+      "title": "How does it work?",
+      "subtitle": "Tokens and limits",
+      "content": [
+        {
+          "key": "Tokens",
+          "value": "Words or parts of words AI processes"
+        },
+        {
+          "key": "Limit",
+          "value": "E.g., 4096 tokens for GPT-3.5"
+        },
+        {
+          "key": "Consequence",
+          "value": "Older tokens are dropped as new ones come in"
+        }
+      ],
+      "next": "Why does AI forget?"
+    },
+    {
+      "title": "Why does AI forget?",
+      "subtitle": "The context window overflow",
+      "content": [
+        {
+          "key": "Reason",
+          "value": "New information pushes out old tokens"
+        },
+        {
+          "key": "Analogy",
+          "value": "Like a conveyor belt with limited space"
+        },
+        {
+          "key": "Impact",
+          "value": "AI loses access to earlier parts of the conversation"
+        }
+      ],
+      "next": "Real-world example"
+    },
+    {
+      "title": "Real-world example",
+      "subtitle": "When AI loses the plot",
+      "content": [
+        {
+          "key": "Scenario",
+          "value": "Long chat with multiple topics"
+        },
+        {
+          "key": "Problem",
+          "value": "AI forgets earlier instructions or context"
+        },
+        {
+          "key": "Solution",
+          "value": "Summarize or repeat key points"
+        }
+      ],
+      "next": "Why it matters in practice"
+    },
+    {
+      "title": "Why it matters in practice",
+      "subtitle": "The limits of AI memory",
+      "content": [
+        {
+          "key": "Challenge",
+          "value": "AI can\u2019t maintain long-term context"
+        },
+        {
+          "key": "Workaround",
+          "value": "Break tasks into smaller chunks"
+        },
+        {
+          "key": "Future",
+          "value": "Larger context windows are being developed"
+        }
+      ],
+      "next": "How to handle it"
+    },
+    {
+      "title": "How to handle it",
+      "subtitle": "Tips for working with AI",
+      "content": [
+        {
+          "key": "Tip 1",
+          "value": "Keep messages concise and focused"
+        },
+        {
+          "key": "Tip 2",
+          "value": "Recap important points periodically"
+        },
+        {
+          "key": "Tip 3",
+          "value": "Use tools to manage long conversations"
+        }
+      ],
+      "next": "The future of context windows"
+    },
+    {
+      "title": "The future of context windows",
+      "subtitle": "What\u2019s next for AI memory?",
+      "content": [
+        {
+          "key": "Trend",
+          "value": "Models with larger context windows"
+        },
+        {
+          "key": "Example",
+          "value": "GPT-4\u2019s 32k token limit"
+        },
+        {
+          "key": "Potential",
+          "value": "Better handling of long-term context"
+        }
+      ],
+      "next": "Key takeaway"
+    },
+    {
+      "title": "Key takeaway",
+      "subtitle": "Understanding AI\u2019s memory limits",
+      "content": [
+        {
+          "key": "Insight",
+          "value": "Context window determines AI\u2019s memory span"
+        },
+        {
+          "key": "Action",
+          "value": "Adapt your prompts to fit within limits"
+        },
+        {
+          "key": "Outlook",
+          "value": "Future AI will remember more, but for now, keep it concise"
+        }
+      ],
+      "next": ""
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "topic": "Day 4: Tokens explained like LEGO blocks",
+  "slides": [
+    {
+      "title": "Wait, What Are Tokens?",
+      "subtitle": "The Building Blocks of AI Language",
+      "content": [
+        {
+          "key": "Question",
+          "value": "Ever wonder how AI understands text?"
+        },
+        {
+          "key": "Hint",
+          "value": "It\u2019s not words\u2014it\u2019s smaller pieces."
+        },
+        {
+          "key": "Teaser",
+          "value": "Think LEGO blocks for language."
+        }
+      ],
+      "next": "What\u2019s a Token, Really?"
+    },
+    {
+      "title": "What\u2019s a Token, Really?",
+      "subtitle": "The Atomic Unit of Text",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "A token is a single unit of text."
+        },
+        {
+          "key": "Example",
+          "value": "\u2018Hello\u2019 is one token, \u2018world!\u2019 is two."
+        },
+        {
+          "key": "Why?",
+          "value": "AI processes text one token at a time."
+        }
+      ],
+      "next": "Tokens vs. Words"
+    },
+    {
+      "title": "Tokens vs. Words",
+      "subtitle": "Not Always the Same Thing",
+      "content": [
+        {
+          "key": "Words",
+          "value": "\u2018Cat\u2019 is one word, one token."
+        },
+        {
+          "key": "Punctuation",
+          "value": "\u2018Hello,\u2019 is two tokens: \u2018Hello\u2019 + \u2018,\u2019."
+        },
+        {
+          "key": "Spaces",
+          "value": "Even spaces are tokens!"
+        }
+      ],
+      "next": "LEGO Analogy"
+    },
+    {
+      "title": "LEGO Analogy",
+      "subtitle": "Tokens as Building Blocks",
+      "content": [
+        {
+          "key": "LEGO Bricks",
+          "value": "Each brick is a token."
+        },
+        {
+          "key": "Build",
+          "value": "Combine tokens to create meaning."
+        },
+        {
+          "key": "Flexibility",
+          "value": "Tokens let AI handle any text structure."
+        }
+      ],
+      "next": "Tokenization Process"
+    },
+    {
+      "title": "Tokenization Process",
+      "subtitle": "Breaking Text into Tokens",
+      "content": [
+        {
+          "key": "Step 1",
+          "value": "Input text into the AI model."
+        },
+        {
+          "key": "Step 2",
+          "value": "Model splits text into tokens."
+        },
+        {
+          "key": "Step 3",
+          "value": "Tokens are processed one by one."
+        }
+      ],
+      "next": "Why Tokens Matter"
+    },
+    {
+      "title": "Why Tokens Matter",
+      "subtitle": "The Backbone of AI Language",
+      "content": [
+        {
+          "key": "Efficiency",
+          "value": "Tokens make processing faster."
+        },
+        {
+          "key": "Precision",
+          "value": "AI understands context better."
+        },
+        {
+          "key": "Scalability",
+          "value": "Handles any text length or complexity."
+        }
+      ],
+      "next": "Token Limits"
+    },
+    {
+      "title": "Token Limits",
+      "subtitle": "The AI\u2019s Attention Span",
+      "content": [
+        {
+          "key": "Limit",
+          "value": "Most models handle ~2048 tokens max."
+        },
+        {
+          "key": "Impact",
+          "value": "Long texts get truncated."
+        },
+        {
+          "key": "Workaround",
+          "value": "Split text into chunks if needed."
+        }
+      ],
+      "next": "Tokens in Action"
+    },
+    {
+      "title": "Tokens in Action",
+      "subtitle": "Real-World Applications",
+      "content": [
+        {
+          "key": "Chatbots",
+          "value": "Understand and respond to messages."
+        },
+        {
+          "key": "Translation",
+          "value": "Break sentences into tokens for accuracy."
+        },
+        {
+          "key": "Summarization",
+          "value": "Identify key tokens to condense text."
+        }
+      ],
+      "next": "Final Thoughts"
+    },
+    {
+      "title": "Final Thoughts",
+      "subtitle": "Tokens = AI\u2019s Language Superpower",
+      "content": [
+        {
+          "key": "Takeaway",
+          "value": "Tokens are the foundation of AI text processing."
+        },
+        {
+          "key": "LEGO Lesson",
+          "value": "Small pieces build big ideas."
+        },
+        {
+          "key": "Next Step",
+          "value": "Explore tokenization tools and APIs."
+        }
+      ],
+      "next": "Stay Curious!"
+    }
+  ]
+}

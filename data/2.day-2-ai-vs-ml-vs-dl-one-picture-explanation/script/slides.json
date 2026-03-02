@@ -1,0 +1,138 @@
+{
+  "topic": "Day 2: AI vs ML vs DL",
+  "slides": [
+    {
+      "title": "Artificial Intelligence (AI)",
+      "subtitle": "The Big Picture",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "AI is the simulation of human intelligence in machines."
+        },
+        {
+          "key": "Goal",
+          "value": "Create systems that can perform tasks requiring human intelligence."
+        },
+        {
+          "key": "Examples",
+          "value": "Siri, Alexa, self-driving cars"
+        }
+      ],
+      "next": "Machine Learning (ML)"
+    },
+    {
+      "title": "Machine Learning (ML)",
+      "subtitle": "A Subset of AI",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "ML is a method of training algorithms to learn from data."
+        },
+        {
+          "key": "Focus",
+          "value": "Developing algorithms that can improve automatically through experience."
+        },
+        {
+          "key": "Examples",
+          "value": "Recommendation systems, image recognition"
+        }
+      ],
+      "next": "Types of ML"
+    },
+    {
+      "title": "Types of Machine Learning",
+      "subtitle": "Supervised, Unsupervised, Reinforcement",
+      "content": [
+        {
+          "key": "Supervised Learning",
+          "value": "Trains on labeled data (input-output pairs)."
+        },
+        {
+          "key": "Unsupervised Learning",
+          "value": "Finds patterns in unlabeled data."
+        },
+        {
+          "key": "Reinforcement Learning",
+          "value": "Learns through trial and error with rewards/penalties."
+        }
+      ],
+      "next": "Deep Learning (DL)"
+    },
+    {
+      "title": "Deep Learning (DL)",
+      "subtitle": "A Subset of ML",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "DL uses multi-layered artificial neural networks for learning."
+        },
+        {
+          "key": "Key Feature",
+          "value": "Automatically learns hierarchical representations of data."
+        },
+        {
+          "key": "Examples",
+          "value": "Natural language processing, computer vision"
+        }
+      ],
+      "next": "Neural Networks"
+    },
+    {
+      "title": "Neural Networks",
+      "subtitle": "Building Blocks of DL",
+      "content": [
+        {
+          "key": "Structure",
+          "value": "Layers of interconnected nodes (neurons) inspired by the brain."
+        },
+        {
+          "key": "Function",
+          "value": "Processes input data through layers, learning complex patterns."
+        },
+        {
+          "key": "Types",
+          "value": "Feedforward, Convolutional, Recurrent"
+        }
+      ],
+      "next": "Applications"
+    },
+    {
+      "title": "Applications",
+      "subtitle": "Real-World Uses",
+      "content": [
+        {
+          "key": "AI",
+          "value": "Virtual assistants, game playing (e.g., AlphaGo)"
+        },
+        {
+          "key": "ML",
+          "value": "Fraud detection, predictive analytics"
+        },
+        {
+          "key": "DL",
+          "value": "Speech recognition, autonomous vehicles"
+        }
+      ],
+      "next": "Summary"
+    },
+    {
+      "title": "Summary",
+      "subtitle": "Key Takeaways",
+      "content": [
+        {
+          "key": "AI",
+          "value": "Broad field of intelligent machines."
+        },
+        {
+          "key": "ML",
+          "value": "AI subset focused on learning from data."
+        },
+        {
+          "key": "DL",
+          "value": "ML subset using deep neural networks."
+        }
+      ],
+      "next": "End"
+    }
+  ]
+}

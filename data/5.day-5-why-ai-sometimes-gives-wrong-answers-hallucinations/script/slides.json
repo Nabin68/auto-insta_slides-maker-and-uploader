@@ -1,0 +1,176 @@
+{
+  "topic": "Day 5: Why AI sometimes gives wrong answers (hallucinations)",
+  "slides": [
+    {
+      "title": "AI Hallucinations: The Hidden Pitfall",
+      "subtitle": "Why does AI sometimes make stuff up?",
+      "content": [
+        {
+          "key": "Question",
+          "value": "Can you trust AI if it invents facts?"
+        },
+        {
+          "key": "Fact",
+          "value": "AI can confidently give wrong answers."
+        },
+        {
+          "key": "Relevance",
+          "value": "Understand why and how to mitigate it."
+        }
+      ],
+      "next": "What are hallucinations?"
+    },
+    {
+      "title": "What are Hallucinations?",
+      "subtitle": "When AI invents information",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "AI generates false or nonsensical information."
+        },
+        {
+          "key": "Example",
+          "value": "AI claims a fictional event as historical fact."
+        },
+        {
+          "key": "Why it happens",
+          "value": "AI predicts patterns, not truth."
+        }
+      ],
+      "next": "How do hallucinations occur?"
+    },
+    {
+      "title": "How Do Hallucinations Occur?",
+      "subtitle": "The mechanics behind AI mistakes",
+      "content": [
+        {
+          "key": "Pattern Matching",
+          "value": "AI predicts next words based on training data."
+        },
+        {
+          "key": "Lack of Understanding",
+          "value": "AI doesn\u2019t comprehend context like humans."
+        },
+        {
+          "key": "Overconfidence",
+          "value": "AI assigns high probability to wrong answers."
+        }
+      ],
+      "next": "Training data limitations"
+    },
+    {
+      "title": "Training Data Limitations",
+      "subtitle": "Garbage in, garbage out",
+      "content": [
+        {
+          "key": "Incomplete Data",
+          "value": "AI learns from limited or biased information."
+        },
+        {
+          "key": "Noise in Data",
+          "value": "Errors in training data propagate to outputs."
+        },
+        {
+          "key": "Generalization",
+          "value": "AI fills gaps with plausible but incorrect info."
+        }
+      ],
+      "next": "Model architecture flaws"
+    },
+    {
+      "title": "Model Architecture Flaws",
+      "subtitle": "Design limitations lead to errors",
+      "content": [
+        {
+          "key": "Fixed Context Window",
+          "value": "AI forgets earlier parts of long conversations."
+        },
+        {
+          "key": "Lack of Fact-Checking",
+          "value": "AI doesn\u2019t verify its own outputs."
+        },
+        {
+          "key": "Optimization for Fluency",
+          "value": "AI prioritizes sounding right over being right."
+        }
+      ],
+      "next": "Real-world consequences"
+    },
+    {
+      "title": "Real-World Consequences",
+      "subtitle": "Why hallucinations matter",
+      "content": [
+        {
+          "key": "Misinformation",
+          "value": "AI spreads false facts unintentionally."
+        },
+        {
+          "key": "Trust Erosion",
+          "value": "Users lose confidence in AI systems."
+        },
+        {
+          "key": "Critical Failures",
+          "value": "Wrong answers in high-stakes scenarios (e.g., healthcare)."
+        }
+      ],
+      "next": "How to mitigate hallucinations"
+    },
+    {
+      "title": "How to Mitigate Hallucinations",
+      "subtitle": "Strategies for more reliable AI",
+      "content": [
+        {
+          "key": "Better Training Data",
+          "value": "Use high-quality, diverse datasets."
+        },
+        {
+          "key": "Fact-Checking Mechanisms",
+          "value": "Integrate external verification tools."
+        },
+        {
+          "key": "Human Oversight",
+          "value": "Review AI outputs in critical applications."
+        }
+      ],
+      "next": "The future of AI reliability"
+    },
+    {
+      "title": "The Future of AI Reliability",
+      "subtitle": "Where are we headed?",
+      "content": [
+        {
+          "key": "Research Focus",
+          "value": "Improving AI\u2019s ability to reason and verify."
+        },
+        {
+          "key": "Transparency",
+          "value": "Making AI\u2019s decision-making process clearer."
+        },
+        {
+          "key": "User Awareness",
+          "value": "Educating users about AI limitations."
+        }
+      ],
+      "next": "Key takeaways"
+    },
+    {
+      "title": "Key Takeaways",
+      "subtitle": "What you need to remember",
+      "content": [
+        {
+          "key": "Hallucinations are common",
+          "value": "AI isn\u2019t perfect and can invent information."
+        },
+        {
+          "key": "Root causes",
+          "value": "Training data, model design, and lack of understanding."
+        },
+        {
+          "key": "Mitigation is key",
+          "value": "Combine AI with human oversight and verification."
+        }
+      ],
+      "next": "Stay curious and informed!"
+    }
+  ]
+}

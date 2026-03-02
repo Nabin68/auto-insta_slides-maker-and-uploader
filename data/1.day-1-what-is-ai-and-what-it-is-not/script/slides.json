@@ -1,0 +1,153 @@
+{
+  "topic": "Day 1: What is AI (and what it is NOT)",
+  "slides": [
+    {
+      "title": "Introduction to AI",
+      "subtitle": "Understanding the Basics",
+      "content": [
+        {
+          "key": "Definition",
+          "value": "Artificial Intelligence (AI) is the simulation of human intelligence in machines programmed to think, learn, and adapt."
+        },
+        {
+          "key": "Goal",
+          "value": "To create systems that can perform tasks requiring human intelligence, such as learning, reasoning, problem-solving, perception, and understanding language."
+        }
+      ],
+      "next": "Types of AI"
+    },
+    {
+      "title": "Types of AI",
+      "subtitle": "Categorizing AI Systems",
+      "content": [
+        {
+          "key": "Narrow AI",
+          "value": "Designed for specific tasks, e.g., facial recognition, voice assistants."
+        },
+        {
+          "key": "General AI",
+          "value": "Hypothetical AI with human-like intelligence capable of understanding, learning, and applying knowledge across various domains."
+        },
+        {
+          "key": "Superintelligent AI",
+          "value": "Theoretical AI surpassing human intelligence in all aspects."
+        }
+      ],
+      "next": "How AI Works"
+    },
+    {
+      "title": "How AI Works",
+      "subtitle": "Core Components",
+      "content": [
+        {
+          "key": "Machine Learning",
+          "value": "Algorithms enabling machines to learn from data and improve over time."
+        },
+        {
+          "key": "Neural Networks",
+          "value": "Inspired by the human brain, these networks process complex data inputs."
+        },
+        {
+          "key": "Data",
+          "value": "The foundation of AI, used for training, testing, and validation."
+        }
+      ],
+      "next": "Common Misconceptions"
+    },
+    {
+      "title": "Common Misconceptions",
+      "subtitle": "What AI is NOT",
+      "content": [
+        {
+          "key": "AI is not Magic",
+          "value": "It relies on data, algorithms, and computational power, not supernatural abilities."
+        },
+        {
+          "key": "AI is not Conscious",
+          "value": "Current AI lacks self-awareness, emotions, and subjective experiences."
+        },
+        {
+          "key": "AI is not Omnipotent",
+          "value": "It has limitations and can make mistakes, especially in unfamiliar situations."
+        }
+      ],
+      "next": "AI in Everyday Life"
+    },
+    {
+      "title": "AI in Everyday Life",
+      "subtitle": "Real-World Applications",
+      "content": [
+        {
+          "key": "Healthcare",
+          "value": "Diagnosis, personalized medicine, and drug discovery."
+        },
+        {
+          "key": "Transportation",
+          "value": "Autonomous vehicles, traffic management, and route optimization."
+        },
+        {
+          "key": "Entertainment",
+          "value": "Recommendation systems, content creation, and gaming."
+        }
+      ],
+      "next": "Ethical Considerations"
+    },
+    {
+      "title": "Ethical Considerations",
+      "subtitle": "Responsible AI Development",
+      "content": [
+        {
+          "key": "Bias",
+          "value": "Ensuring AI systems do not perpetuate or amplify existing biases."
+        },
+        {
+          "key": "Privacy",
+          "value": "Protecting user data and ensuring transparency in data usage."
+        },
+        {
+          "key": "Accountability",
+          "value": "Establishing clear responsibility for AI decisions and actions."
+        }
+      ],
+      "next": "Future of AI"
+    },
+    {
+      "title": "Future of AI",
+      "subtitle": "What Lies Ahead",
+      "content": [
+        {
+          "key": "Advancements",
+          "value": "Continued progress in machine learning, robotics, and natural language processing."
+        },
+        {
+          "key": "Integration",
+          "value": "AI becoming more embedded in daily life, industries, and decision-making processes."
+        },
+        {
+          "key": "Regulation",
+          "value": "Development of policies and frameworks to govern AI use and ensure ethical standards."
+        }
+      ],
+      "next": "Conclusion"
+    },
+    {
+      "title": "Conclusion",
+      "subtitle": "Key Takeaways",
+      "content": [
+        {
+          "key": "AI is Transformative",
+          "value": "It has the potential to revolutionize industries and improve quality of life."
+        },
+        {
+          "key": "AI is Not Perfect",
+          "value": "It has limitations and requires careful development and deployment."
+        },
+        {
+          "key": "AI is a Tool",
+          "value": "Its impact depends on how it is used and by whom."
+        }
+      ],
+      "next": "Stay Tuned for Day 2"
+    }
+  ]
+}
